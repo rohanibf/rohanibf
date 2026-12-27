@@ -1,16 +1,13 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm rohanibf
 
-<!--
-**rohanibf/rohanibf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on rohanibf projects and keeping notes in the open.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohanibf&theme=dracula" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanibf&layout=compact&theme=dracula" height="150" />
+
